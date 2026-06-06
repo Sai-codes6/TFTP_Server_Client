@@ -1,0 +1,24 @@
+# Binaries
+tftp_server
+tftp_client
+
+# Object files
+*.o
+
+# Test files transferred during testing
+*.txt
+*.bin
+*.dat
+!README.md
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*~
+
+# macOS
+.DS_Store
+
+# Core dumps
+core
